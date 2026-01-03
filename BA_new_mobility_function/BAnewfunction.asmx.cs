@@ -4905,9 +4905,6 @@ namespace BA_new_mobility_function
 
 
             }
-
-
-
             return docBytes;
         }
 
