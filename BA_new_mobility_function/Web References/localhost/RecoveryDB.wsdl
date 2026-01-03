@@ -1,0 +1,1502 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="executeQuery">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="flag" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="p_data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="executeQueryResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="executeQueryResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="executeNormalcallProc">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="key" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="customerid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pledgedtls" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="comments" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="executeNormalcallProcResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="executeNormalcallProcResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="executRepledgecallProc">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="key" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="customerid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pledgedtls" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="comments" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="executRepledgecallProcResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="executRepledgecallProcResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="check_employee1">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="ecode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="passwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="check_employee1Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="check_employee1Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_CRFSearch_mob_app">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="flag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_CRFSearch_mob_appResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="get_CRFSearch_mob_appResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_CRF_HODApprove_mob_app">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="flag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_CRF_HODApprove_mob_appResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="get_CRF_HODApprove_mob_appResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_table_data">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="flag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_table_dataResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="get_table_dataResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_ba_mob_app_service">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="flag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_ba_mob_app_serviceResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="get_ba_mob_app_serviceResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_ba_new_method">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="flag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_ba_new_methodResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="get_ba_new_methodResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_Function_new_mobility">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="flag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_Function_new_mobilityResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="get_Function_new_mobilityResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_mob_app_cash_management">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="flag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="p_pageval1" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="p_pageval2" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="p_parval" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_mob_app_cash_managementResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="get_mob_app_cash_managementResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_mob_cash_mgt_change">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="flag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="p_pageval1" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="p_pageval2" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="p_parval" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_mob_cash_mgt_changeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="get_mob_cash_mgt_changeResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="execut_Mt_callProc">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="key" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="customerid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pledgedtls" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="comments" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="execut_Mt_callProcResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="execut_Mt_callProcResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="executeDoorstep">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="flag" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="p_data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="executeDoorstepResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="executeDoorstepResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BusinessReportQuery">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="flag" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="p_data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BusinessReportQueryResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BusinessReportQueryResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BRSQuery">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="flag" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="p_data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BRSQueryResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BRSQueryResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="getselectData">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="flag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="p_data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="getselectDataResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="getselectDataResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="executeAnnexureUpdate">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="BranchID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="FirmID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="ParAccount" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="subAccount" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CutoffDate" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="PassbookBalance" type="s:double" />
+            <s:element minOccurs="0" maxOccurs="1" name="Annexure1" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="OtherCharges" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Annexure2" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Annexure3" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Annexure4" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="UserID" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="LedgerBalance" type="s:double" />
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="executeAnnexureUpdateResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="executeAnnexureUpdateResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Doorstep_LEAD_Branch">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="branch_id" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="user_id" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FormData" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Doorstep_LEAD_BranchResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Doorstep_LEAD_BranchResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Ncd_Branch_Mailcontent">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="flag" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="indata" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="image1" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="flag1" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="slno" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Ncd_Branch_MailcontentResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Ncd_Branch_MailcontentResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GOLDLOAN_LEAD_Branch">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="branch_id" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="user_id" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="OptionID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="FormData" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GOLDLOAN_LEAD_BranchResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GOLDLOAN_LEAD_BranchResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Ncd_Branch">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="branch_id" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="user_id" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="OptionID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="FormData" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Ncd_BranchResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Ncd_BranchResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="executAuctioncallProc">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="key" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="customerid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pledgedtls" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="comments" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="executAuctioncallProcResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="executAuctioncallProcResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="executeStoreRecvConfirm">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="BranchID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userID" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="pktcnt" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="executeStoreRecvConfirmResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="executeStoreRecvConfirmResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="executeSurpluscallProc">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Type_id" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Remark" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="cust_id" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="userid" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="executeSurpluscallProcResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="executeSurpluscallProcResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="newfunctiongood">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="TypeId" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="empcode" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="branch" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="refname" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ref_addr" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="ref_phone1" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="ref_phone2" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="ref_pin" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="ref_mail" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ref_job" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ref_pot" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="exptd_pldgamt" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="tt_gldwt" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="schme_typ" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="ref_income" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="dst" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="st" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="newfunctiongoodResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="newfunctiongoodResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Cdldoc_conversion">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="cust_id" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="doc_name" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="pan_no" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="PassbookCopy" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="status" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Cdldoc_conversionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Cdldoc_conversionResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="callToProcMobAppTakeoverRpt">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="flag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="p_data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="callToProcMobAppTakeoverRptResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="callToProcMobAppTakeoverRptResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_hRfunction">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="p_flag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="p_empcode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="p_paydate" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_hRfunctionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="get_hRfunctionResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_ess_virtual_access">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="flag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="get_ess_virtual_accessResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="get_ess_virtual_accessResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="executeQuerySoapIn">
+    <wsdl:part name="parameters" element="tns:executeQuery" />
+  </wsdl:message>
+  <wsdl:message name="executeQuerySoapOut">
+    <wsdl:part name="parameters" element="tns:executeQueryResponse" />
+  </wsdl:message>
+  <wsdl:message name="executeNormalcallProcSoapIn">
+    <wsdl:part name="parameters" element="tns:executeNormalcallProc" />
+  </wsdl:message>
+  <wsdl:message name="executeNormalcallProcSoapOut">
+    <wsdl:part name="parameters" element="tns:executeNormalcallProcResponse" />
+  </wsdl:message>
+  <wsdl:message name="executRepledgecallProcSoapIn">
+    <wsdl:part name="parameters" element="tns:executRepledgecallProc" />
+  </wsdl:message>
+  <wsdl:message name="executRepledgecallProcSoapOut">
+    <wsdl:part name="parameters" element="tns:executRepledgecallProcResponse" />
+  </wsdl:message>
+  <wsdl:message name="check_employee1SoapIn">
+    <wsdl:part name="parameters" element="tns:check_employee1" />
+  </wsdl:message>
+  <wsdl:message name="check_employee1SoapOut">
+    <wsdl:part name="parameters" element="tns:check_employee1Response" />
+  </wsdl:message>
+  <wsdl:message name="get_CRFSearch_mob_appSoapIn">
+    <wsdl:part name="parameters" element="tns:get_CRFSearch_mob_app" />
+  </wsdl:message>
+  <wsdl:message name="get_CRFSearch_mob_appSoapOut">
+    <wsdl:part name="parameters" element="tns:get_CRFSearch_mob_appResponse" />
+  </wsdl:message>
+  <wsdl:message name="get_CRF_HODApprove_mob_appSoapIn">
+    <wsdl:part name="parameters" element="tns:get_CRF_HODApprove_mob_app" />
+  </wsdl:message>
+  <wsdl:message name="get_CRF_HODApprove_mob_appSoapOut">
+    <wsdl:part name="parameters" element="tns:get_CRF_HODApprove_mob_appResponse" />
+  </wsdl:message>
+  <wsdl:message name="get_table_dataSoapIn">
+    <wsdl:part name="parameters" element="tns:get_table_data" />
+  </wsdl:message>
+  <wsdl:message name="get_table_dataSoapOut">
+    <wsdl:part name="parameters" element="tns:get_table_dataResponse" />
+  </wsdl:message>
+  <wsdl:message name="get_ba_mob_app_serviceSoapIn">
+    <wsdl:part name="parameters" element="tns:get_ba_mob_app_service" />
+  </wsdl:message>
+  <wsdl:message name="get_ba_mob_app_serviceSoapOut">
+    <wsdl:part name="parameters" element="tns:get_ba_mob_app_serviceResponse" />
+  </wsdl:message>
+  <wsdl:message name="get_ba_new_methodSoapIn">
+    <wsdl:part name="parameters" element="tns:get_ba_new_method" />
+  </wsdl:message>
+  <wsdl:message name="get_ba_new_methodSoapOut">
+    <wsdl:part name="parameters" element="tns:get_ba_new_methodResponse" />
+  </wsdl:message>
+  <wsdl:message name="get_Function_new_mobilitySoapIn">
+    <wsdl:part name="parameters" element="tns:get_Function_new_mobility" />
+  </wsdl:message>
+  <wsdl:message name="get_Function_new_mobilitySoapOut">
+    <wsdl:part name="parameters" element="tns:get_Function_new_mobilityResponse" />
+  </wsdl:message>
+  <wsdl:message name="get_mob_app_cash_managementSoapIn">
+    <wsdl:part name="parameters" element="tns:get_mob_app_cash_management" />
+  </wsdl:message>
+  <wsdl:message name="get_mob_app_cash_managementSoapOut">
+    <wsdl:part name="parameters" element="tns:get_mob_app_cash_managementResponse" />
+  </wsdl:message>
+  <wsdl:message name="get_mob_cash_mgt_changeSoapIn">
+    <wsdl:part name="parameters" element="tns:get_mob_cash_mgt_change" />
+  </wsdl:message>
+  <wsdl:message name="get_mob_cash_mgt_changeSoapOut">
+    <wsdl:part name="parameters" element="tns:get_mob_cash_mgt_changeResponse" />
+  </wsdl:message>
+  <wsdl:message name="execut_Mt_callProcSoapIn">
+    <wsdl:part name="parameters" element="tns:execut_Mt_callProc" />
+  </wsdl:message>
+  <wsdl:message name="execut_Mt_callProcSoapOut">
+    <wsdl:part name="parameters" element="tns:execut_Mt_callProcResponse" />
+  </wsdl:message>
+  <wsdl:message name="executeDoorstepSoapIn">
+    <wsdl:part name="parameters" element="tns:executeDoorstep" />
+  </wsdl:message>
+  <wsdl:message name="executeDoorstepSoapOut">
+    <wsdl:part name="parameters" element="tns:executeDoorstepResponse" />
+  </wsdl:message>
+  <wsdl:message name="BusinessReportQuerySoapIn">
+    <wsdl:part name="parameters" element="tns:BusinessReportQuery" />
+  </wsdl:message>
+  <wsdl:message name="BusinessReportQuerySoapOut">
+    <wsdl:part name="parameters" element="tns:BusinessReportQueryResponse" />
+  </wsdl:message>
+  <wsdl:message name="BRSQuerySoapIn">
+    <wsdl:part name="parameters" element="tns:BRSQuery" />
+  </wsdl:message>
+  <wsdl:message name="BRSQuerySoapOut">
+    <wsdl:part name="parameters" element="tns:BRSQueryResponse" />
+  </wsdl:message>
+  <wsdl:message name="getselectDataSoapIn">
+    <wsdl:part name="parameters" element="tns:getselectData" />
+  </wsdl:message>
+  <wsdl:message name="getselectDataSoapOut">
+    <wsdl:part name="parameters" element="tns:getselectDataResponse" />
+  </wsdl:message>
+  <wsdl:message name="executeAnnexureUpdateSoapIn">
+    <wsdl:part name="parameters" element="tns:executeAnnexureUpdate" />
+  </wsdl:message>
+  <wsdl:message name="executeAnnexureUpdateSoapOut">
+    <wsdl:part name="parameters" element="tns:executeAnnexureUpdateResponse" />
+  </wsdl:message>
+  <wsdl:message name="Doorstep_LEAD_BranchSoapIn">
+    <wsdl:part name="parameters" element="tns:Doorstep_LEAD_Branch" />
+  </wsdl:message>
+  <wsdl:message name="Doorstep_LEAD_BranchSoapOut">
+    <wsdl:part name="parameters" element="tns:Doorstep_LEAD_BranchResponse" />
+  </wsdl:message>
+  <wsdl:message name="Ncd_Branch_MailcontentSoapIn">
+    <wsdl:part name="parameters" element="tns:Ncd_Branch_Mailcontent" />
+  </wsdl:message>
+  <wsdl:message name="Ncd_Branch_MailcontentSoapOut">
+    <wsdl:part name="parameters" element="tns:Ncd_Branch_MailcontentResponse" />
+  </wsdl:message>
+  <wsdl:message name="GOLDLOAN_LEAD_BranchSoapIn">
+    <wsdl:part name="parameters" element="tns:GOLDLOAN_LEAD_Branch" />
+  </wsdl:message>
+  <wsdl:message name="GOLDLOAN_LEAD_BranchSoapOut">
+    <wsdl:part name="parameters" element="tns:GOLDLOAN_LEAD_BranchResponse" />
+  </wsdl:message>
+  <wsdl:message name="Ncd_BranchSoapIn">
+    <wsdl:part name="parameters" element="tns:Ncd_Branch" />
+  </wsdl:message>
+  <wsdl:message name="Ncd_BranchSoapOut">
+    <wsdl:part name="parameters" element="tns:Ncd_BranchResponse" />
+  </wsdl:message>
+  <wsdl:message name="executAuctioncallProcSoapIn">
+    <wsdl:part name="parameters" element="tns:executAuctioncallProc" />
+  </wsdl:message>
+  <wsdl:message name="executAuctioncallProcSoapOut">
+    <wsdl:part name="parameters" element="tns:executAuctioncallProcResponse" />
+  </wsdl:message>
+  <wsdl:message name="executeStoreRecvConfirmSoapIn">
+    <wsdl:part name="parameters" element="tns:executeStoreRecvConfirm" />
+  </wsdl:message>
+  <wsdl:message name="executeStoreRecvConfirmSoapOut">
+    <wsdl:part name="parameters" element="tns:executeStoreRecvConfirmResponse" />
+  </wsdl:message>
+  <wsdl:message name="executeSurpluscallProcSoapIn">
+    <wsdl:part name="parameters" element="tns:executeSurpluscallProc" />
+  </wsdl:message>
+  <wsdl:message name="executeSurpluscallProcSoapOut">
+    <wsdl:part name="parameters" element="tns:executeSurpluscallProcResponse" />
+  </wsdl:message>
+  <wsdl:message name="newfunctiongoodSoapIn">
+    <wsdl:part name="parameters" element="tns:newfunctiongood" />
+  </wsdl:message>
+  <wsdl:message name="newfunctiongoodSoapOut">
+    <wsdl:part name="parameters" element="tns:newfunctiongoodResponse" />
+  </wsdl:message>
+  <wsdl:message name="Cdldoc_conversionSoapIn">
+    <wsdl:part name="parameters" element="tns:Cdldoc_conversion" />
+  </wsdl:message>
+  <wsdl:message name="Cdldoc_conversionSoapOut">
+    <wsdl:part name="parameters" element="tns:Cdldoc_conversionResponse" />
+  </wsdl:message>
+  <wsdl:message name="callToProcMobAppTakeoverRptSoapIn">
+    <wsdl:part name="parameters" element="tns:callToProcMobAppTakeoverRpt" />
+  </wsdl:message>
+  <wsdl:message name="callToProcMobAppTakeoverRptSoapOut">
+    <wsdl:part name="parameters" element="tns:callToProcMobAppTakeoverRptResponse" />
+  </wsdl:message>
+  <wsdl:message name="get_hRfunctionSoapIn">
+    <wsdl:part name="parameters" element="tns:get_hRfunction" />
+  </wsdl:message>
+  <wsdl:message name="get_hRfunctionSoapOut">
+    <wsdl:part name="parameters" element="tns:get_hRfunctionResponse" />
+  </wsdl:message>
+  <wsdl:message name="get_ess_virtual_accessSoapIn">
+    <wsdl:part name="parameters" element="tns:get_ess_virtual_access" />
+  </wsdl:message>
+  <wsdl:message name="get_ess_virtual_accessSoapOut">
+    <wsdl:part name="parameters" element="tns:get_ess_virtual_accessResponse" />
+  </wsdl:message>
+  <wsdl:portType name="RecoveryDBSoap">
+    <wsdl:operation name="executeQuery">
+      <wsdl:input message="tns:executeQuerySoapIn" />
+      <wsdl:output message="tns:executeQuerySoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="executeNormalcallProc">
+      <wsdl:input message="tns:executeNormalcallProcSoapIn" />
+      <wsdl:output message="tns:executeNormalcallProcSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="executRepledgecallProc">
+      <wsdl:input message="tns:executRepledgecallProcSoapIn" />
+      <wsdl:output message="tns:executRepledgecallProcSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="check_employee1">
+      <wsdl:input message="tns:check_employee1SoapIn" />
+      <wsdl:output message="tns:check_employee1SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="get_CRFSearch_mob_app">
+      <wsdl:input message="tns:get_CRFSearch_mob_appSoapIn" />
+      <wsdl:output message="tns:get_CRFSearch_mob_appSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="get_CRF_HODApprove_mob_app">
+      <wsdl:input message="tns:get_CRF_HODApprove_mob_appSoapIn" />
+      <wsdl:output message="tns:get_CRF_HODApprove_mob_appSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="get_table_data">
+      <wsdl:input message="tns:get_table_dataSoapIn" />
+      <wsdl:output message="tns:get_table_dataSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="get_ba_mob_app_service">
+      <wsdl:input message="tns:get_ba_mob_app_serviceSoapIn" />
+      <wsdl:output message="tns:get_ba_mob_app_serviceSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="get_ba_new_method">
+      <wsdl:input message="tns:get_ba_new_methodSoapIn" />
+      <wsdl:output message="tns:get_ba_new_methodSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="get_Function_new_mobility">
+      <wsdl:input message="tns:get_Function_new_mobilitySoapIn" />
+      <wsdl:output message="tns:get_Function_new_mobilitySoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="get_mob_app_cash_management">
+      <wsdl:input message="tns:get_mob_app_cash_managementSoapIn" />
+      <wsdl:output message="tns:get_mob_app_cash_managementSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="get_mob_cash_mgt_change">
+      <wsdl:input message="tns:get_mob_cash_mgt_changeSoapIn" />
+      <wsdl:output message="tns:get_mob_cash_mgt_changeSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="execut_Mt_callProc">
+      <wsdl:input message="tns:execut_Mt_callProcSoapIn" />
+      <wsdl:output message="tns:execut_Mt_callProcSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="executeDoorstep">
+      <wsdl:input message="tns:executeDoorstepSoapIn" />
+      <wsdl:output message="tns:executeDoorstepSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BusinessReportQuery">
+      <wsdl:input message="tns:BusinessReportQuerySoapIn" />
+      <wsdl:output message="tns:BusinessReportQuerySoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BRSQuery">
+      <wsdl:input message="tns:BRSQuerySoapIn" />
+      <wsdl:output message="tns:BRSQuerySoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="getselectData">
+      <wsdl:input message="tns:getselectDataSoapIn" />
+      <wsdl:output message="tns:getselectDataSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="executeAnnexureUpdate">
+      <wsdl:input message="tns:executeAnnexureUpdateSoapIn" />
+      <wsdl:output message="tns:executeAnnexureUpdateSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Doorstep_LEAD_Branch">
+      <wsdl:input message="tns:Doorstep_LEAD_BranchSoapIn" />
+      <wsdl:output message="tns:Doorstep_LEAD_BranchSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Ncd_Branch_Mailcontent">
+      <wsdl:input message="tns:Ncd_Branch_MailcontentSoapIn" />
+      <wsdl:output message="tns:Ncd_Branch_MailcontentSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GOLDLOAN_LEAD_Branch">
+      <wsdl:input message="tns:GOLDLOAN_LEAD_BranchSoapIn" />
+      <wsdl:output message="tns:GOLDLOAN_LEAD_BranchSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Ncd_Branch">
+      <wsdl:input message="tns:Ncd_BranchSoapIn" />
+      <wsdl:output message="tns:Ncd_BranchSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="executAuctioncallProc">
+      <wsdl:input message="tns:executAuctioncallProcSoapIn" />
+      <wsdl:output message="tns:executAuctioncallProcSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="executeStoreRecvConfirm">
+      <wsdl:input message="tns:executeStoreRecvConfirmSoapIn" />
+      <wsdl:output message="tns:executeStoreRecvConfirmSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="executeSurpluscallProc">
+      <wsdl:input message="tns:executeSurpluscallProcSoapIn" />
+      <wsdl:output message="tns:executeSurpluscallProcSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="newfunctiongood">
+      <wsdl:input message="tns:newfunctiongoodSoapIn" />
+      <wsdl:output message="tns:newfunctiongoodSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Cdldoc_conversion">
+      <wsdl:input message="tns:Cdldoc_conversionSoapIn" />
+      <wsdl:output message="tns:Cdldoc_conversionSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="callToProcMobAppTakeoverRpt">
+      <wsdl:input message="tns:callToProcMobAppTakeoverRptSoapIn" />
+      <wsdl:output message="tns:callToProcMobAppTakeoverRptSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="get_hRfunction">
+      <wsdl:input message="tns:get_hRfunctionSoapIn" />
+      <wsdl:output message="tns:get_hRfunctionSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="get_ess_virtual_access">
+      <wsdl:input message="tns:get_ess_virtual_accessSoapIn" />
+      <wsdl:output message="tns:get_ess_virtual_accessSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="RecoveryDBSoap" type="tns:RecoveryDBSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="executeQuery">
+      <soap:operation soapAction="http://tempuri.org/executeQuery" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="executeNormalcallProc">
+      <soap:operation soapAction="http://tempuri.org/executeNormalcallProc" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="executRepledgecallProc">
+      <soap:operation soapAction="http://tempuri.org/executRepledgecallProc" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="check_employee1">
+      <soap:operation soapAction="http://tempuri.org/check_employee1" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_CRFSearch_mob_app">
+      <soap:operation soapAction="http://tempuri.org/get_CRFSearch_mob_app" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_CRF_HODApprove_mob_app">
+      <soap:operation soapAction="http://tempuri.org/get_CRF_HODApprove_mob_app" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_table_data">
+      <soap:operation soapAction="http://tempuri.org/get_table_data" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_ba_mob_app_service">
+      <soap:operation soapAction="http://tempuri.org/get_ba_mob_app_service" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_ba_new_method">
+      <soap:operation soapAction="http://tempuri.org/get_ba_new_method" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_Function_new_mobility">
+      <soap:operation soapAction="http://tempuri.org/get_Function_new_mobility" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_mob_app_cash_management">
+      <soap:operation soapAction="http://tempuri.org/get_mob_app_cash_management" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_mob_cash_mgt_change">
+      <soap:operation soapAction="http://tempuri.org/get_mob_cash_mgt_change" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="execut_Mt_callProc">
+      <soap:operation soapAction="http://tempuri.org/execut_Mt_callProc" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="executeDoorstep">
+      <soap:operation soapAction="http://tempuri.org/executeDoorstep" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BusinessReportQuery">
+      <soap:operation soapAction="http://tempuri.org/BusinessReportQuery" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BRSQuery">
+      <soap:operation soapAction="http://tempuri.org/BRSQuery" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getselectData">
+      <soap:operation soapAction="http://tempuri.org/getselectData" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="executeAnnexureUpdate">
+      <soap:operation soapAction="http://tempuri.org/executeAnnexureUpdate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Doorstep_LEAD_Branch">
+      <soap:operation soapAction="http://tempuri.org/Doorstep_LEAD_Branch" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Ncd_Branch_Mailcontent">
+      <soap:operation soapAction="http://tempuri.org/Ncd_Branch_Mailcontent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GOLDLOAN_LEAD_Branch">
+      <soap:operation soapAction="http://tempuri.org/GOLDLOAN_LEAD_Branch" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Ncd_Branch">
+      <soap:operation soapAction="http://tempuri.org/Ncd_Branch" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="executAuctioncallProc">
+      <soap:operation soapAction="http://tempuri.org/executAuctioncallProc" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="executeStoreRecvConfirm">
+      <soap:operation soapAction="http://tempuri.org/executeStoreRecvConfirm" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="executeSurpluscallProc">
+      <soap:operation soapAction="http://tempuri.org/executeSurpluscallProc" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="newfunctiongood">
+      <soap:operation soapAction="http://tempuri.org/newfunctiongood" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Cdldoc_conversion">
+      <soap:operation soapAction="http://tempuri.org/Cdldoc_conversion" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="callToProcMobAppTakeoverRpt">
+      <soap:operation soapAction="http://tempuri.org/callToProcMobAppTakeoverRpt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_hRfunction">
+      <soap:operation soapAction="http://tempuri.org/get_hRfunction" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_ess_virtual_access">
+      <soap:operation soapAction="http://tempuri.org/get_ess_virtual_access" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="RecoveryDBSoap12" type="tns:RecoveryDBSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="executeQuery">
+      <soap12:operation soapAction="http://tempuri.org/executeQuery" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="executeNormalcallProc">
+      <soap12:operation soapAction="http://tempuri.org/executeNormalcallProc" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="executRepledgecallProc">
+      <soap12:operation soapAction="http://tempuri.org/executRepledgecallProc" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="check_employee1">
+      <soap12:operation soapAction="http://tempuri.org/check_employee1" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_CRFSearch_mob_app">
+      <soap12:operation soapAction="http://tempuri.org/get_CRFSearch_mob_app" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_CRF_HODApprove_mob_app">
+      <soap12:operation soapAction="http://tempuri.org/get_CRF_HODApprove_mob_app" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_table_data">
+      <soap12:operation soapAction="http://tempuri.org/get_table_data" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_ba_mob_app_service">
+      <soap12:operation soapAction="http://tempuri.org/get_ba_mob_app_service" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_ba_new_method">
+      <soap12:operation soapAction="http://tempuri.org/get_ba_new_method" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_Function_new_mobility">
+      <soap12:operation soapAction="http://tempuri.org/get_Function_new_mobility" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_mob_app_cash_management">
+      <soap12:operation soapAction="http://tempuri.org/get_mob_app_cash_management" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_mob_cash_mgt_change">
+      <soap12:operation soapAction="http://tempuri.org/get_mob_cash_mgt_change" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="execut_Mt_callProc">
+      <soap12:operation soapAction="http://tempuri.org/execut_Mt_callProc" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="executeDoorstep">
+      <soap12:operation soapAction="http://tempuri.org/executeDoorstep" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BusinessReportQuery">
+      <soap12:operation soapAction="http://tempuri.org/BusinessReportQuery" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BRSQuery">
+      <soap12:operation soapAction="http://tempuri.org/BRSQuery" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getselectData">
+      <soap12:operation soapAction="http://tempuri.org/getselectData" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="executeAnnexureUpdate">
+      <soap12:operation soapAction="http://tempuri.org/executeAnnexureUpdate" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Doorstep_LEAD_Branch">
+      <soap12:operation soapAction="http://tempuri.org/Doorstep_LEAD_Branch" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Ncd_Branch_Mailcontent">
+      <soap12:operation soapAction="http://tempuri.org/Ncd_Branch_Mailcontent" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GOLDLOAN_LEAD_Branch">
+      <soap12:operation soapAction="http://tempuri.org/GOLDLOAN_LEAD_Branch" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Ncd_Branch">
+      <soap12:operation soapAction="http://tempuri.org/Ncd_Branch" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="executAuctioncallProc">
+      <soap12:operation soapAction="http://tempuri.org/executAuctioncallProc" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="executeStoreRecvConfirm">
+      <soap12:operation soapAction="http://tempuri.org/executeStoreRecvConfirm" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="executeSurpluscallProc">
+      <soap12:operation soapAction="http://tempuri.org/executeSurpluscallProc" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="newfunctiongood">
+      <soap12:operation soapAction="http://tempuri.org/newfunctiongood" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Cdldoc_conversion">
+      <soap12:operation soapAction="http://tempuri.org/Cdldoc_conversion" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="callToProcMobAppTakeoverRpt">
+      <soap12:operation soapAction="http://tempuri.org/callToProcMobAppTakeoverRpt" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_hRfunction">
+      <soap12:operation soapAction="http://tempuri.org/get_hRfunction" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get_ess_virtual_access">
+      <soap12:operation soapAction="http://tempuri.org/get_ess_virtual_access" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="RecoveryDB">
+    <wsdl:port name="RecoveryDBSoap" binding="tns:RecoveryDBSoap">
+      <soap:address location="http://localhost:60540/RecoveryDB.asmx" />
+    </wsdl:port>
+    <wsdl:port name="RecoveryDBSoap12" binding="tns:RecoveryDBSoap12">
+      <soap12:address location="http://localhost:60540/RecoveryDB.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
